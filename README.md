@@ -9,7 +9,6 @@ A Python lab script (`random_user_api.py`) that fetches synthetic user records f
 ## Project Structure
 
 - `README.md`
-- `requirements.txt`
 - `random_user_api.py`
 
 ## Prerequisites & Installation
